@@ -1,0 +1,207 @@
+{
+  "sprint": {
+    "sprintName": "Sprint 42",
+    "team": "活動網頁小組（示範資料）",
+    "startDate": "2026-11-17",
+    "endDate": "2026-11-28",
+    "today": "2026-11-25"
+  },
+  "tasks": [
+    {
+      "key": "WEB-101",
+      "title": "週年慶活動頁：主視覺區塊切版",
+      "status": "done",
+      "type": "feature",
+      "assignee": "Annie",
+      "storyPoints": 5,
+      "dueDate": "2026-11-20",
+      "updatedAt": "2026-11-20T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": [
+        "anniversary"
+      ]
+    },
+    {
+      "key": "WEB-102",
+      "title": "週年慶活動頁：簽到領獎 API 串接",
+      "status": "done",
+      "type": "feature",
+      "assignee": "Jay",
+      "storyPoints": 8,
+      "dueDate": "2026-11-24",
+      "updatedAt": "2026-11-24T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": [
+        "anniversary"
+      ]
+    },
+    {
+      "key": "WEB-103",
+      "title": "簽到獎勵兌換規則確認",
+      "status": "blocked",
+      "type": "chore",
+      "assignee": "Jay",
+      "storyPoints": 3,
+      "dueDate": "2026-11-24",
+      "updatedAt": "2026-11-21T10:00:00+08:00",
+      "blockedReason": "等待營運確認每日獎勵上限",
+      "labels": [
+        "anniversary"
+      ]
+    },
+    {
+      "key": "WEB-104",
+      "title": "活動頁多語系（繁中／英文／泰文）",
+      "status": "in_progress",
+      "type": "feature",
+      "assignee": "Mia",
+      "storyPoints": 5,
+      "dueDate": "2026-11-27",
+      "updatedAt": "2026-11-20T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": [
+        "i18n"
+      ]
+    },
+    {
+      "key": "WEB-105",
+      "title": "設計稿交付：活動頁手機版",
+      "status": "done",
+      "type": "design",
+      "assignee": "Ivy",
+      "storyPoints": 3,
+      "dueDate": "2026-11-19",
+      "updatedAt": "2026-11-19T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": [
+        "handoff"
+      ]
+    },
+    {
+      "key": "WEB-106",
+      "title": "設計稿交付：活動頁桌機版",
+      "status": "in_review",
+      "type": "design",
+      "assignee": "Ivy",
+      "storyPoints": 3,
+      "dueDate": "2026-11-24",
+      "updatedAt": "2026-11-24T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": [
+        "handoff"
+      ]
+    },
+    {
+      "key": "WEB-107",
+      "title": "GA4 事件埋點規格",
+      "status": "todo",
+      "type": "chore",
+      "assignee": null,
+      "storyPoints": 2,
+      "dueDate": "2026-11-27",
+      "updatedAt": "2026-11-23T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": [
+        "tracking"
+      ]
+    },
+    {
+      "key": "WEB-108",
+      "title": "活動倒數計時元件",
+      "status": "done",
+      "type": "feature",
+      "assignee": "Annie",
+      "storyPoints": 2,
+      "dueDate": "2026-11-21",
+      "updatedAt": "2026-11-21T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": []
+    },
+    {
+      "key": "WEB-109",
+      "title": "iOS Safari 主視覺跑版修正",
+      "status": "done",
+      "type": "bug",
+      "assignee": "Annie",
+      "storyPoints": 2,
+      "dueDate": "2026-11-25",
+      "updatedAt": "2026-11-25T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": []
+    },
+    {
+      "key": "WEB-110",
+      "title": "排行榜 API 回應時間優化",
+      "status": "blocked",
+      "type": "feature",
+      "assignee": "Jay",
+      "storyPoints": 5,
+      "dueDate": "2026-11-27",
+      "updatedAt": "2026-11-22T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": []
+    },
+    {
+      "key": "WEB-111",
+      "title": "活動規則頁文案上稿",
+      "status": "done",
+      "type": "chore",
+      "assignee": "Mia",
+      "storyPoints": 1,
+      "dueDate": "2026-11-20",
+      "updatedAt": "2026-11-20T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": []
+    },
+    {
+      "key": "WEB-112",
+      "title": "分享卡片 OG 圖自動產生",
+      "status": "todo",
+      "type": "feature",
+      "assignee": "Mia",
+      "storyPoints": 3,
+      "dueDate": "2026-11-28",
+      "updatedAt": "2026-11-18T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": []
+    },
+    {
+      "key": "WEB-113",
+      "title": "上線前 QA 檢查清單",
+      "status": "todo",
+      "type": "chore",
+      "assignee": "Ken",
+      "storyPoints": 2,
+      "dueDate": "2026-11-28",
+      "updatedAt": "2026-11-24T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": [
+        "qa"
+      ]
+    },
+    {
+      "key": "WEB-114",
+      "title": "CDN 快取規則設定",
+      "status": "done",
+      "type": "chore",
+      "assignee": "Ken",
+      "storyPoints": 2,
+      "dueDate": "2026-11-21",
+      "updatedAt": "2026-11-21T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": []
+    },
+    {
+      "key": "WEB-115",
+      "title": "活動頁 Lighthouse 效能優化",
+      "status": "in_progress",
+      "type": "feature",
+      "assignee": "Annie",
+      "storyPoints": 3,
+      "dueDate": "2026-11-28",
+      "updatedAt": "2026-11-24T10:00:00+08:00",
+      "blockedReason": null,
+      "labels": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "sprint-digest-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sprint progress digest agent: Jira / Notion tasks -> deterministic metrics -> LLM narrative -> guardrail validation -> Markdown / Google Chat. Also exposed as an MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "digest": "tsx --no-warnings src/cli.ts",
+    "mcp": "tsx --no-warnings src/mcp.ts",
+    "eval": "tsx --no-warnings scripts/eval.ts",
+    "mcp:smoke": "tsx --no-warnings scripts/mcp-smoke.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vitest": "4.0.18"
+  }
+}
